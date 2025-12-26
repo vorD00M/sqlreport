@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<module>
+    <name>SQLReport</name>
+    <label>SQL Report</label>
+    <parent>Tools</parent>
+    <version>1.0</version>
+    <dependencies>
+        <vtiger_version>8.*</vtiger_version>
+    </dependencies>
+    <files>
+        <file>modules/SQLReport</file>
+    </files>
+    <tables>
+        <table>
+            <name>vtiger_sqlreport</name>
+            <sql><![CDATA[
+CREATE TABLE vtiger_sqlreport (
+sqlreportid INT(11) NOT NULL,
+name VARCHAR(255) NOT NULL,
+sql_query LONGTEXT NOT NULL,
+description TEXT,
+PRIMARY KEY (sqlreportid)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+]]></sql>
+        </table>
+    </tables>
+</module>
